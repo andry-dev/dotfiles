@@ -32,4 +32,6 @@ export ZK_NOTEBOOK_DIR="$HOME/Sync/Notes"
 export PLAN9="/home/andry/prjs/other/plan9port"
 export PATH="$PATH:$PLAN9/bin"
 
+[ -d "$HOME/go/bin" ] && export PATH="$PATH:$HOME/go/bin"
+
 [ -f "$HOME/.local/bin/env" ] && . "$HOME/.local/bin/env"

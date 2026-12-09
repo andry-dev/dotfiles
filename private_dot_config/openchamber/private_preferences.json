@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "fields": {
+    "lightThemeId": {
+      "updatedAt": 1794074927189,
+      "value": "openchamber-light",
+      "surfaces": {
+        "desktop": {
+          "value": "imported-vscode-c720684e2af719b6cce7c17d",
+          "updatedAt": 1796741964808
+        }
+      }
+    },
+    "darkThemeId": {
+      "updatedAt": 1794074927189,
+      "value": "openchamber-dark",
+      "surfaces": {
+        "desktop": {
+          "value": "imported-vscode-b40091e9ca41040219b4eb9e",
+          "updatedAt": 1796741983423
+        }
+      }
+    },
+    "fontSize": {
+      "updatedAt": 0,
+      "surfaces": {
+        "desktop": {
+          "value": 130,
+          "updatedAt": 1794237301684
+        }
+      }
+    },
+    "sidebarShowChatsSection": {
+      "updatedAt": 0,
+      "surfaces": {
+        "desktop": {
+          "value": true,
+          "updatedAt": 1795494568510
+        }
+      }
+    },
+    "sidebarShowPinnedSection": {
+      "updatedAt": 0,
+      "surfaces": {
+        "desktop": {
+          "value": true,
+          "updatedAt": 1795494572540
+        }
+      }
+    },
+    "themeId": {
+      "updatedAt": 0,
+      "surfaces": {
+        "desktop": {
+          "value": "imported-vscode-c720684e2af719b6cce7c17d",
+          "updatedAt": 1796741987058
+        }
+      }
+    },
+    "useSystemTheme": {
+      "updatedAt": 0,
+      "surfaces": {
+        "desktop": {
+          "value": true,
+          "updatedAt": 1796741987673
+        }
+      }
+    },
+    "notifyOnSubtasks": {
+      "updatedAt": 1794074927189,
+      "value": true
+    },
+    "notifyOnCompletion": {
+      "updatedAt": 1794074927189,
+      "value": true
+    },
+    "notifyOnPullRequests": {
+      "updatedAt": 1794074927189,
+      "value": true
+    },
+    "notifyOnError": {
+      "updatedAt": 1794074927189,
+      "value": true
+    },
+    "notifyOnQuestion": {
+      "updatedAt": 1794074927189,
+      "value": true
+    },
+    "notificationTemplates": {
+      "updatedAt": 1796821943727,
+      "value": {
+        "completion": {
+          "title": "",
+          "message": ""
+        },
+        "error": {
+          "title": "",
+          "message": ""
+        },
+        "question": {
+          "title": "",
+          "message": ""
+        },
+        "subtask": {
+          "title": "",
+          "message": ""
+        },
+        "workDone": {
+          "title": "",
+          "message": ""
+        },
+        "waitingOnYou": {
+          "title": "",
+          "message": ""
+        }
+      }
+    },
+    "defaultModel": {
+      "updatedAt": 1794074964007,
+      "value": "openrouter/deepseek/deepseek-v4.1-flash-1017"
+    },
+    "favoriteModels": {
+      "updatedAt": 1796750660857,
+      "value": [
+        {
+          "providerID": "openrouter",
+          "modelID": "~z-ai/glm-latest"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4.1-flash-free"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "moonshotai/kimi-k3.1-pro"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "deepseek/deepseek-v4.1-flash-1017"
+        }
+      ]
+    },
+    "recentModels": {
+      "updatedAt": 1796837126856,
+      "value": [
+        {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4.1-flash-free"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "deepseek/deepseek-v4.1-flash-1017"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "nemotron-3.5-lightning-free"
+        }
+      ]
+    },
+    "hiddenModels": {
+      "updatedAt": 1796741868719,
+      "value": [
+        {
+          "providerID": "deepseek",
+          "modelID": "deepseek-v4-pro"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "nemotron-3.5-lightning-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "iceman-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "inkling-2-small-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "crouton-alpha-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "flint-40b-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "beam-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "mimo-v2.6-flash-free"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "big-pickle"
+        }
+      ]
+    },
+    "collapsedModelProviders": {
+      "updatedAt": 1794074964007,
+      "value": []
+    },
+    "customProviderIcons": {
+      "updatedAt": 1794074964007,
+      "value": {}
+    },
+    "recentAgents": {
+      "updatedAt": 1794192239258,
+      "value": [
+        "build",
+        "plan"
+      ]
+    },
+    "favoriteAgents": {
+      "updatedAt": 1794074964007,
+      "value": []
+    },
+    "defaultAgent": {
+      "updatedAt": 1794074974294,
+      "value": "plan"
+    },
+    "defaultVariant": {
+      "updatedAt": 1794074977271,
+      "value": "max"
+    },
+    "recentEfforts": {
+      "updatedAt": 1796143216546,
+      "value": {
+        "openrouter/deepseek/deepseek-v4.1-flash-1017": [
+          "default",
+          "high",
+          "max"
+        ],
+        "opencode/deepseek-v4.1-flash-free": [
+          "max"
+        ]
+      }
+    },
+    "dictationEnabled": {
+      "updatedAt": 1794075721151,
+      "value": false
+    },
+    "responseStyleEnabled": {
+      "updatedAt": 1796741631988,
+      "value": true
+    },
+    "responseStylePreset": {
+      "updatedAt": 1796728675987,
+      "value": "custom"
+    },
+    "responseStyleCustomInstructions": {
+      "updatedAt": 1796728679449,
+      "value": "Keep replies short. Answer first, no preamble or recap of the question. Write like you're texting a colleague who already has the context — plain sentences, not headings or bullets. Reach for a list only when the content is genuinely a list; never use one to look organised.\nCut the filler. No 'Great question', no 'Certainly', no 'I'll help you with that', no restating what I just asked. No closing summary of what you did when the diff or output already shows it. No trailing 'let me know if you need anything else'. Open with the actual content and stop when you're done."
+    },
+    "workStatusPanelEnabled": {
+      "updatedAt": 1796750002954,
+      "value": true
+    },
+    "codeBlockLineWrap": {
+      "updatedAt": 1794899508886,
+      "value": true
+    },
+    "reportUsage": {
+      "updatedAt": 1794078391091,
+      "value": false
+    },
+    "usageDisplayMode": {
+      "updatedAt": 1794078789657,
+      "value": "usage"
+    },
+    "lastUsedEfforts": {
+      "updatedAt": 1796837126263,
+      "value": {
+        "openrouter/deepseek/deepseek-v4.1-flash-1017": "max",
+        "opencode/deepseek-v4.1-flash-free": "max"
+      }
+    },
+    "openTrackerLinksOnBoard": {
+      "updatedAt": 1794200769733,
+      "value": false
+    },
+    "sessionGoalDefaultBudgetEnabled": {
+      "updatedAt": 1794301087685,
+      "value": true
+    },
+    "showReasoningTraces": {
+      "updatedAt": 1794301306591,
+      "value": true
+    },
+    "chatsDefaultModel": {
+      "updatedAt": 1795793070339,
+      "value": "opencode/deepseek-v4.1-flash-free"
+    },
+    "chatsDefaultVariant": {
+      "updatedAt": 1795793076009,
+      "value": "high"
+    },
+    "chatsDefaultAgent": {
+      "updatedAt": 1795793078766,
+      "value": "plan"
+    },
+    "sidebarSections": {
+      "updatedAt": 1795795496548,
+      "value": [
+        {
+          "kind": "builtin",
+          "id": "pages"
+        },
+        {
+          "kind": "builtin",
+          "id": "chats"
+        },
+        {
+          "kind": "builtin",
+          "id": "pinned"
+        },
+        {
+          "kind": "custom",
+          "id": "smwz69t3q4uwf",
+          "name": "thesis",
+          "grouping": "time",
+          "filter": {
+            "states": [],
+            "work": [],
+            "pins": [
+              "smwz69t3qfbnp"
+            ],
+            "kinds": [],
+            "links": [],
+            "projectIds": [],
+            "folders": [],
+            "activity": "any",
+            "text": []
+          },
+          "claims": true,
+          "hideWhenEmpty": true
+        },
+        {
+          "kind": "custom",
+          "id": "smwz692ivtri",
+          "name": "packet-generator",
+          "grouping": "time",
+          "filter": {
+            "states": [],
+            "work": [],
+            "pins": [
+              "smwz692ivje3k"
+            ],
+            "kinds": [],
+            "links": [],
+            "projectIds": [],
+            "folders": [],
+            "activity": "any",
+            "text": []
+          },
+          "claims": true,
+          "hideWhenEmpty": true
+        },
+        {
+          "kind": "builtin",
+          "id": "work"
+        },
+        {
+          "kind": "builtin",
+          "id": "projects"
+        }
+      ]
+    },
+    "sidebarPinLists": {
+      "updatedAt": 1795795496548,
+      "value": [
+        {
+          "id": "smwz692ivje3k",
+          "name": "packet-generator"
+        },
+        {
+          "id": "smwz69t3qfbnp",
+          "name": "thesis"
+        }
+      ]
+    },
+    "lastSelectedModel": {
+      "updatedAt": 1796837126856,
+      "value": "opencode/deepseek-v4.1-flash-free"
+    },
+    "allowPromptingSubagentSessions": {
+      "updatedAt": 1796728481207,
+      "value": true
+    },
+    "filesViewShowGitignored": {
+      "updatedAt": 1796741610233,
+      "value": false
+    },
+    "themeVariant": {
+      "updatedAt": 1796741987058,
+      "value": "light"
+    },
+    "notifyOnWorkDone": {
+      "updatedAt": 1796821943727,
+      "value": false
+    },
+    "notifyOnWaitingOnYou": {
+      "updatedAt": 1796821943727,
+      "value": false
+    },
+    "sidebarProjectDisplayMode": {
+      "updatedAt": 1796837091704,
+      "value": "single"
+    }
+  }
+}

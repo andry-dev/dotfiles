@@ -1,0 +1,160 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "provider": {
+        "Lemonade-Kosuzu": {
+            "models": {
+                "gemma-4-31B-it-qat-GGUF-UD-Q4_K_XL": { // model id (see `lemonade list`)
+                    "name": "Gemma 4 31B QAT MTP (Kosuzu)" // friendly name (for you)
+                },
+                "gemma-4-26B-A4B-it-qat-GGUF-UD-Q4_K_XL": { // model id (see `lemonade list`)
+                    "name": "Gemma 4 26B A4B QAT MTP (Kosuzu)" // friendly name (for you)
+                },
+            },
+            "name": "Lemonade (kosuzu)",
+            "npm": "@ai-sdk/openai-compatible", // this lets us use lemonade's local OpenAI endpoint
+            "options": {
+                "apiKey": "", // api key can be anything
+                "baseURL": "https://kosuzu.tail6fb1ea.ts.net/v1" // this is the port/address of your local server (this is the default here)
+            }
+        },
+        "Lemonade": {
+            "models": {
+                // "Muse-Glimmer-30B-GGUF": { // model id (see `lemonade list`)
+                //     "name": "Muse Glimmer 30B (local)" // friendly name (for you)
+                // },
+                // "Gemma-4-12B-it-MTP-GGUF": { // model id (see `lemonade list`)
+                //     "name": "Gemma 4 12B MTP (local)" // friendly name (for you)
+                // },
+                // "Gemma-4-26B-A4B-it-MTP-GGUF": { // model id (see `lemonade list`)
+                //     "name": "Gemma 4 26B MTP (local)" // friendly name (for you)
+                // },
+                // "Gemma-4-31B-it-MTP-GGUF": { // model id (see `lemonade list`)
+                //     "name": "Gemma 4 31B MTP (local)" // friendly name (for you)
+                // },
+                "gemma-4-26B-A4B-it-qat-GGUF-UD-Q4_K_XL": { // model id (see `lemonade list`)
+                    "name": "Gemma 4 26B A4B QAT MTP (local)" // friendly name (for you)
+                },
+                "gemma-4-31B-it-qat-GGUF-UD-Q4_K_XL": { // model id (see `lemonade list`)
+                    "name": "Gemma 4 31B QAT MTP (local)" // friendly name (for you)
+                },
+                // "Swift-1.5-Qwen3.8-27B-GGUF-Q4_K_M": {
+                //     "name": "Swift 1.5 Qwen 3.8 Q4"
+                // },
+                "Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF-Swift-1.5-Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp": {
+                    "name": "Swift 1.5 Qwen 3.8 IQ3S"
+                },
+                // "Qwen3.8-27B-GGUF": { // model id (see `lemonade list`)
+                //     "name": "Qwen3.8 27B (local)" // friendly name (for you)
+                // },
+            },
+            "name": "Lemonade (local)",
+            "npm": "@ai-sdk/openai-compatible", // this lets us use lemonade's local OpenAI endpoint
+            "options": {
+                "apiKey": "", // api key can be anything
+                "baseURL": "http://127.0.0.1:13305/v1" // this is the port/address of your local server (this is the default here)
+            }
+        }
+    },
+    "plugins": [
+      "@openchamber/opencode-search-providers@^1",
+      "@tarquinen/opencode-dcp@latest",
+      "opencode-snip@latest",
+      "context-mode"
+    ],
+    "mcp": {
+      "servers": {
+        "paper-search-mcp": {
+          "type": "local",
+          "command": [
+            "uvx",
+            "--with",
+            "mcp<2",
+            "paper-search-mcp"
+          ],
+          "disabled": false
+          
+          
+        },
+        "serea": {
+          "type": "local",
+          "command": [
+            "serena",
+            "start-mcp-server"
+          ],
+          "disabled": false
+        },
+        "semble": {
+          "type": "local",
+          "command": [
+            "uvx",
+            "--from",
+            "semble[mcp]",
+            "semble"
+          ],
+          "disabled": false
+        }
+      }
+    },
+    "experimental": {
+      "background_compaction": false,
+      "mcp_skills": true
+    },
+    "policies": [
+      {
+        "action": "skill.use",
+        "resource": "forgetful-cli-setup",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-context-gather",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-encode-repo",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-entities",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-explore",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-files",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-procedures",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-recall",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "forgetful-remember",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "deep-research",
+        "effect": "deny"
+      },
+      {
+        "action": "skill.use",
+        "resource": "context7-mcp",
+        "effect": "deny"
+      }
+    ],
+    "providers": {}
+}

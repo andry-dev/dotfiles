@@ -5,3 +5,7 @@ runit/
 .xprofile
 .local/dotfiles
 {{- end }}
+
+.config/opencode/service.json
+.config/opencode/opencode.jsonc.openchamber.backup
+.config/opencode/skills/*/.git
