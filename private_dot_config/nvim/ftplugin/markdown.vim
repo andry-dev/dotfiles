@@ -1,2 +1,2 @@
-setlocal conceallevel=0
+setlocal conceallevel=3
 setlocal spell

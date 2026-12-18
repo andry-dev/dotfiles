@@ -3,4 +3,4 @@
 SETUVAR EDITOR:nvim
 SETUVAR __fish_initialized:4300
 SETUVAR fish_history:
-SETUVAR fish_user_paths:/home/andry/\x2eopencode/bin\x1e/home/andry/\x2elocal/bin_custom\x1e/home/andry/\x2ecargo/bin\x1e/home/andry/\x2enix\x2dprofile/bin\x1e/nix/var/nix/profiles/default/bin
+SETUVAR fish_user_paths:/home/andry/\x2elocal/bin\x1e/home/andry/\x2eopencode/bin\x1e/home/andry/\x2elocal/bin_custom\x1e/home/andry/\x2ecargo/bin\x1e/home/andry/\x2enix\x2dprofile/bin\x1e/nix/var/nix/profiles/default/bin

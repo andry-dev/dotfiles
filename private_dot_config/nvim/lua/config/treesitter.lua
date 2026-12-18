@@ -7,7 +7,6 @@ local languages = {
     "css",
     "cuda",
     "dockerfile",
-    "elixir",
     "gitcommit",
     "html",
     "lua",
@@ -16,6 +15,7 @@ local languages = {
     "rust",
     "typst",
     "vimdoc",
+    "kdl",
 }
 
 require('nvim-treesitter').install(languages)
@@ -43,9 +43,9 @@ vim.api.nvim_create_autocmd('FileType', {
             return
         end
 
-        -- if query_status(lang, 'highlights') then
-        --     vim.treesitter.start()
-        -- end
+        if query_status(lang, 'highlights') then
+            vim.treesitter.start(event.buf, event.match)
+        end
 
         if query_status(lang, 'folds') then
             vim.wo.foldmethod = 'expr'

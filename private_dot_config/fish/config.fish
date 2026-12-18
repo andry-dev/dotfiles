@@ -52,3 +52,6 @@ set -gx MAMBA_EXE "/home/andry/miniforge3/bin/mamba"
 set -gx MAMBA_ROOT_PREFIX "/home/andry/.local/share/mamba"
 $MAMBA_EXE shell hook --shell fish --root-prefix $MAMBA_ROOT_PREFIX | source
 # <<< mamba initialize <<<
+
+# uv
+fish_add_path "/home/andry/.local/bin"

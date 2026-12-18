@@ -69,10 +69,15 @@ vim.pack.add({
     'https://github.com/barrettruth/canola.nvim',
     'https://github.com/malewicz1337/oil-git.nvim',
 
+    -- Fix neovim-inside-neovim
+    'https://github.com/willothy/flatten.nvim',
+
     --- Git
     'https://github.com/tpope/vim-fugitive',
     'https://github.com/lewis6991/gitsigns.nvim',
-    'https://github.com/pwntester/octo.nvim',
+    'https://github.com/justinmk/guh.nvim',
+    'https://forge.barrettruth.com/barrettruth/diffs.nvim',
+    'https://github.com/sindrets/diffview.nvim',
 
     --- Picker
     'https://github.com/ibhagwan/fzf-lua',
@@ -140,6 +145,15 @@ vim.pack.add({
 })
 
 require('oil').setup()
+require('flatten').setup({
+    window = { open = 'smart' },
+    hooks = {
+        should_block = function(argv)
+            return vim.tbl_contains(argv, '-b') or
+                   vim.tbl_contains(argv, '--block')
+        end,
+    },
+})
 
 -- if false then
 --     ---@type system_events.Config

@@ -66,6 +66,15 @@
         }
       }
     },
+    "sidebarDetailedZoneRows": {
+      "updatedAt": 0,
+      "surfaces": {
+        "desktop": {
+          "value": false,
+          "updatedAt": 1796839175259
+        }
+      }
+    },
     "notifyOnSubtasks": {
       "updatedAt": 1794074927189,
       "value": true
@@ -116,44 +125,56 @@
       }
     },
     "defaultModel": {
-      "updatedAt": 1794074964007,
-      "value": "openrouter/deepseek/deepseek-v4.1-flash-1017"
+      "updatedAt": 1796838500621,
+      "value": "opencode/deepseek-v4.1-flash-free"
     },
     "favoriteModels": {
-      "updatedAt": 1796750660857,
+      "updatedAt": 1797256437347,
       "value": [
         {
           "providerID": "openrouter",
-          "modelID": "~z-ai/glm-latest"
+          "modelID": "deepseek/deepseek-v4.1-flash-1214"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "z-ai/glm-5.3-flash"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "z-ai/glm-5.3"
         },
         {
           "providerID": "opencode",
-          "modelID": "deepseek-v4.1-flash-free"
+          "modelID": "muse-ember-1.1-free"
         },
         {
           "providerID": "openrouter",
           "modelID": "moonshotai/kimi-k3.1-pro"
-        },
-        {
-          "providerID": "openrouter",
-          "modelID": "deepseek/deepseek-v4.1-flash-1017"
         }
       ]
     },
     "recentModels": {
-      "updatedAt": 1796837126856,
+      "updatedAt": 1797286035958,
       "value": [
+        {
+          "providerID": "openrouter",
+          "modelID": "deepseek/deepseek-v4.1-flash-1214"
+        },
         {
           "providerID": "opencode",
           "modelID": "deepseek-v4.1-flash-free"
         },
         {
           "providerID": "openrouter",
+          "modelID": "z-ai/glm-5.3"
+        },
+        {
+          "providerID": "openrouter",
           "modelID": "deepseek/deepseek-v4.1-flash-1017"
         },
         {
           "providerID": "opencode",
-          "modelID": "nemotron-3.5-lightning-free"
+          "modelID": "muse-ember-1.1-free"
         }
       ]
     },
@@ -221,12 +242,8 @@
       "updatedAt": 1794074974294,
       "value": "plan"
     },
-    "defaultVariant": {
-      "updatedAt": 1794074977271,
-      "value": "max"
-    },
     "recentEfforts": {
-      "updatedAt": 1796143216546,
+      "updatedAt": 1797286028802,
       "value": {
         "openrouter/deepseek/deepseek-v4.1-flash-1017": [
           "default",
@@ -234,6 +251,16 @@
           "max"
         ],
         "opencode/deepseek-v4.1-flash-free": [
+          "high",
+          "max"
+        ],
+        "opencode/muse-ember-1.1-free": [
+          "max"
+        ],
+        "openrouter/z-ai/glm-5.3": [
+          "max"
+        ],
+        "openrouter/deepseek/deepseek-v4.1-flash-1214": [
           "max"
         ]
       }
@@ -271,10 +298,16 @@
       "value": "usage"
     },
     "lastUsedEfforts": {
-      "updatedAt": 1796837126263,
+      "updatedAt": 1797256441422,
       "value": {
         "openrouter/deepseek/deepseek-v4.1-flash-1017": "max",
-        "opencode/deepseek-v4.1-flash-free": "max"
+        "openrouter/~z-ai/glm-latest": "max",
+        "openrouter/moonshotai/kimi-k3.1-pro": "max",
+        "opencode/muse-ember-1.1-free": "max",
+        "openrouter/z-ai/glm-5.3": "max",
+        "openrouter/z-ai/glm-5.3-flash": "max",
+        "opencode/deepseek-v4.1-flash-free": "max",
+        "openrouter/deepseek/deepseek-v4.1-flash-1214": "max"
       }
     },
     "openTrackerLinksOnBoard": {
@@ -294,7 +327,7 @@
       "value": "opencode/deepseek-v4.1-flash-free"
     },
     "chatsDefaultVariant": {
-      "updatedAt": 1795793076009,
+      "updatedAt": 1796840541180,
       "value": "high"
     },
     "chatsDefaultAgent": {
@@ -382,8 +415,8 @@
       ]
     },
     "lastSelectedModel": {
-      "updatedAt": 1796837126856,
-      "value": "opencode/deepseek-v4.1-flash-free"
+      "updatedAt": 1797256443064,
+      "value": "openrouter/deepseek/deepseek-v4.1-flash-1214"
     },
     "allowPromptingSubagentSessions": {
       "updatedAt": 1796728481207,
@@ -397,17 +430,41 @@
       "updatedAt": 1796741987058,
       "value": "light"
     },
+    "sidebarProjectDisplayMode": {
+      "updatedAt": 1796839182004,
+      "value": "all"
+    },
     "notifyOnWorkDone": {
-      "updatedAt": 1796821943727,
+      "updatedAt": 1796838615076,
       "value": false
     },
     "notifyOnWaitingOnYou": {
-      "updatedAt": 1796821943727,
+      "updatedAt": 1796838615076,
       "value": false
     },
-    "sidebarProjectDisplayMode": {
-      "updatedAt": 1796837091704,
-      "value": "single"
+    "sidebarWorktreeNameByBranch": {
+      "updatedAt": 1796839177049,
+      "value": false
+    },
+    "defaultVariant": {
+      "updatedAt": 1796840534730,
+      "value": "max"
+    },
+    "agentBrowserSharesLogins": {
+      "updatedAt": 1796840570415,
+      "value": false
+    },
+    "workStatusHiddenSections": {
+      "updatedAt": 1796896598867,
+      "value": []
+    },
+    "workStatusHiddenSectionsExplicit": {
+      "updatedAt": 1796896597546,
+      "value": true
+    },
+    "tableCellWrap": {
+      "updatedAt": 1796901305260,
+      "value": true
     }
   }
 }

@@ -36,7 +36,7 @@ require("conform").setup({
         ["_"] = (not vim.g.prefers_energy_efficiency and { "trim_whitespace" }) or {},
     },
 
-    format_after_save = function(bufnr)
+    format_on_save = function(bufnr)
         if vim.g.disable_autoformat or vim.b[bufnr].disable_autoformat then
             return
         end

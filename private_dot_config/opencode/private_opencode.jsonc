@@ -57,8 +57,6 @@
     },
     "plugins": [
       "@openchamber/opencode-search-providers@^1",
-      "@tarquinen/opencode-dcp@latest",
-      "opencode-snip@latest",
       "context-mode"
     ],
     "mcp": {
@@ -72,10 +70,10 @@
             "paper-search-mcp"
           ],
           "disabled": false
-          
-          
+
+
         },
-        "serea": {
+        "serena": {
           "type": "local",
           "command": [
             "serena",
@@ -96,63 +94,12 @@
       }
     },
     "experimental": {
-      "background_compaction": false,
       "mcp_skills": true
     },
     "policies": [
       {
         "action": "skill.use",
-        "resource": "forgetful-cli-setup",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-context-gather",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-encode-repo",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-entities",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-explore",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-files",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-procedures",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-recall",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "forgetful-remember",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
         "resource": "deep-research",
-        "effect": "deny"
-      },
-      {
-        "action": "skill.use",
-        "resource": "context7-mcp",
         "effect": "deny"
       }
     ],
